@@ -1,33 +1,52 @@
 body {
-    background-color: white;
     font-family: Arial;
     text-align: center;
+    background-color: #f2f2f2;
     margin-top: 100px;
-    transition: 0.5s;
 }
 
-.container {
-    background-color: lightgray;
-    width: 400px;
+.box {
+    background-color: white;
+    width: 300px;
     margin: auto;
     padding: 30px;
     border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
 }
 
 h1 {
-    color: darkgreen;
+    color: #333;
+}
+
+h2 {
+    font-size: 50px;
+    color: #007bff;
 }
 
 button {
-    padding: 12px 25px;
+    padding: 10px 15px;
+    margin: 5px;
     font-size: 16px;
-    background-color: green;
-    color: white;
     border: none;
     border-radius: 5px;
     cursor: pointer;
 }
 
 button:hover {
-    background-color: darkgreen;
+    opacity: 0.8;
+}
+
+button:nth-child(3) {
+    background-color: green;
+    color: white;
+}
+
+button:nth-child(4) {
+    background-color: red;
+    color: white;
+}
+
+button:nth-child(5) {
+    background-color: gray;
+    color: white;
 }

@@ -1,19 +1,20 @@
-function changeColor() {
+let count = 0;
 
-    const colors = [
-        "lightblue",
-        "lightgreen",
-        "lightpink",
-        "lightyellow",
-        "orange"
-    ];
-
-    const randomColor =
-        colors[Math.floor(Math.random() * colors.length)];
-
-    document.body.style.backgroundColor = randomColor;
-
-    document.getElementById("heading").innerHTML =
-        "Background Changed!";
+function updateDisplay() {
+    document.getElementById("count").innerText = count;
 }
 
+function increase() {
+    count++;
+    updateDisplay();
+}
+
+function decrease() {
+    count--;
+    updateDisplay();
+}
+
+function reset() {
+    count = 0;
+    updateDisplay();
+}
